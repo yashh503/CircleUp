@@ -1,0 +1,1 @@
+// NativeWind removed; no global type augmentation needed. 
